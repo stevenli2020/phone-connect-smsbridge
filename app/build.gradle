@@ -1,0 +1,31 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.phoneconnect.smsbridge'
+    compileSdkVersion 28
+    buildToolsVersion '30.0.3'
+
+    defaultConfig {
+        applicationId 'com.phoneconnect.smsbridge'
+        minSdkVersion 28
+        targetSdkVersion 28
+        versionCode 1
+        versionName '1.0.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+        encoding 'UTF-8'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+dependencies {
+    implementation 'org.nanohttpd:nanohttpd:2.3.1'
+}
